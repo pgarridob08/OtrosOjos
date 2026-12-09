@@ -17,5 +17,5 @@ Contacto público: otrosojoscolaboran@gmail.com (botones «Escríbenos por corre
 
 Pendientes:
 - WhatsApp de Otros Ojos: los botones están ocultos en un comentario `OCULTO` en `index.html` (reemplazar `56900000000`)
-- PDF para celular (un paso por pantalla): por regenerar con la nueva marca
+- PDF para celular (un paso por página, 390×844): `pdf/*-celular.pdf`, generados desde los recorridos
 - Íconos nuevos (rombos de alerta, miras) dentro de los esquemas de cada mapa
