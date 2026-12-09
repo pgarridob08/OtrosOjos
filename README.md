@@ -13,6 +13,8 @@ Identidad: vino #80294E, café #675029, mostaza #D5B009, beige #D6CBBA, lila #BB
 
 Render: Static Site, sin build command, publish directory `.` (o usar `render.yaml`).
 
+Contacto público: otrosojoscolaboran@gmail.com (botones «Escríbenos por correo» y «Pedir un mapa nuevo» en `index.html`).
+
 Pendientes:
 - WhatsApp de Otros Ojos: los botones están ocultos en un comentario `OCULTO` en `index.html` (reemplazar `56900000000`)
 - PDF para celular (un paso por pantalla): por regenerar con la nueva marca
