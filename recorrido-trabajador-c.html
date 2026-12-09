@@ -63,4 +63,5 @@ function g(x){return document.getElementById(x)}
 function r(){var s=P[i];g("f").hidden=!s[0];if(s[0]){g("f").src="img/"+s[0];g("f").alt=s[1]}g("fc").textContent=s[4];g("fc").hidden=!s[4];g("n").textContent=i+1;g("c").textContent="Paso "+(i+1)+" de "+P.length;g("t").textContent=s[2];g("d").textContent=s[3];
 g("p").innerHTML=P.map(function(_,k){return '<i class="'+(k<=i?"on":"")+'"></i>'}).join("");g("a").disabled=i===0;g("s").textContent=i===P.length-1?"Volver al inicio":"Siguiente →"}
 g("a").onclick=function(){if(i>0){i--;r()}};g("s").onclick=function(){i=i===P.length-1?0:i+1;r()};r();
-</script></body></html>
+</script><script src="voz.js" defer></script>
+</body></html>

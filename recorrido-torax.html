@@ -77,4 +77,5 @@ function r(){var s=P[i];g("v").innerHTML=s[0];g("k").textContent=s[1];g("n").tex
 g("e").innerHTML=s[4].map(function(k){return '<li><svg aria-hidden="true"><use href="#s-'+k+'"/></svg><span>'+TXT[k]+'</span></li>'}).join("");
 g("p").innerHTML=P.map(function(_,k){return '<i class="'+(k<=i?"on":"")+'"></i>'}).join("");g("a").disabled=i===0;g("s").textContent=i===P.length-1?"Volver al inicio":"Siguiente →"}
 g("a").onclick=function(){if(i>0){i--;r()}};g("s").onclick=function(){i=i===P.length-1?0:i+1;r()};r();
-</script></body></html>
+</script><script src="voz.js" defer></script>
+</body></html>

@@ -62,6 +62,8 @@ nav.top .panel .wrap{display:grid;flex-wrap:initial;justify-content:initial;alig
 .tile:hover{background:var(--vino2);border-color:#fff}
 .tile.y{background:var(--mostaza);border-color:var(--mostaza);color:var(--tinta)}
 .bar{display:none}
+.hero .vozfila{grid-column:1/-1;margin:12px 0 0}
+.por>.vozfila{margin:-12px 0 0}
 section{padding:48px 0}
 h2{font-size:clamp(34px,5vw,46px);color:var(--cafe);margin:0 0 8px;line-height:1.05}
 .bajada{font-size:22px;margin:0 0 28px;max-width:760px}
@@ -142,6 +144,7 @@ footer a{color:#fff}
  .hero .wrap{grid-template-columns:68px minmax(0,1fr)}.lente{width:68px}.hero h1{font-size:34px}
  .hero p{font-size:17px}
  .tile{font-size:15px;padding:8px;gap:6px}.tile svg{width:20px;height:20px}
+ .hero .vozfila{margin-top:8px} .hero .voz{min-height:44px;padding:4px 14px;font-size:16px}
  .bar{gap:5px;padding-left:6px;padding-right:6px}.bar a{font-size:13px}.bar a.up{flex-basis:50px;height:50px;min-height:50px}
 }
 </style>
@@ -174,7 +177,7 @@ footer a{color:#fff}
 </div></div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="txt">
+  <div class="txt" data-voz="Escuchar la portada">
     <h1 class="tit">Otros Ojos,<span>Cómo llegar</span></h1>
     <p>Mapas claros para moverse por la ciudad. Con fotos de lo que vas a ver, letra grande y una hoja para imprimir.</p>
     <nav class="tiles" aria-label="Accesos rápidos">
@@ -193,7 +196,7 @@ footer a{color:#fff}
 <svg class="ruta" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12H1200" stroke="#675029" stroke-width="10" stroke-dasharray="56 30"/></svg>
 
 <main>
-<section id="mapas"><div class="wrap">
+<section id="mapas"><div class="wrap" data-voz="Escuchar los mapas">
   <h2 class="tit">¿A dónde quieres llegar?</h2>
   <p class="bajada">Cada mapa trae un recorrido paso a paso para el celular y una hoja para imprimir por ambos lados.</p>
   <div class="mapas">
@@ -265,7 +268,7 @@ footer a{color:#fff}
   </div>
 </div></section>
 
-<section id="colabora" style="padding-top:8px"><div class="wrap por">
+<section id="colabora" style="padding-top:8px"><div class="wrap por" data-voz="Escuchar esta parte">
   <div>
     <h2 class="tit">¿Por qué hacer mapas juntos?</h2>
     <p class="bajada" style="margin-bottom:0">Lo que sabe quien camina el barrio no sale en Google: dónde la vereda está rota, en qué esquina hay una banca, qué letrero mirar para no perderse. Un mapa hecho con esas personas sirve más que uno hecho desde un computador. Y al hacerlo, todos aprenden algo.</p>
@@ -303,7 +306,7 @@ footer a{color:#fff}
   </div>
 </div></section>
 
-<section id="como" style="padding-top:8px"><div class="wrap">
+<section id="como" style="padding-top:8px"><div class="wrap" data-voz="Escuchar">
   <h2 class="tit">Cómo usar un mapa</h2>
   <ol class="pasos">
     <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="#D6CBBA" stroke="#675029" stroke-width="4"/><rect x="22" y="12" width="20" height="38" rx="4" fill="none" stroke="#675029" stroke-width="4"/><path d="M29 44h6" stroke="#675029" stroke-width="4" stroke-linecap="round"/></svg>
@@ -318,7 +321,7 @@ footer a{color:#fff}
 <section id="cuentanos" style="padding-top:8px"><div class="wrap">
   <div class="cuenta">
     <div class="il"><img loading="lazy" decoding="async" src="img/pareja-mayores.webp" alt="Ilustración: una pareja de personas mayores, él con bastón"></div>
-    <div class="txt">
+    <div class="txt" data-voz="Escuchar">
       <h2 class="tit">¿Conoces este camino? Cuéntanos.</h2>
       <p>Una vereda rota, un atajo, qué había antes en esa esquina o un lugar al que necesitas llegar. Mándanos un mensaje o un audio, sin crear cuenta.</p>
       <!-- OCULTO hasta tener el número de Otros Ojos: reemplazar 56900000000
@@ -337,7 +340,7 @@ footer a{color:#fff}
   </div>
 </div></section>
 
-<section id="viene" style="padding-top:8px"><div class="wrap">
+<section id="viene" style="padding-top:8px"><div class="wrap" data-voz="Escuchar">
   <h2 class="tit">Lo que viene</h2>
   <div class="viene">
     <div><h3>Que no te engañen</h3><p>Alertas sobre llamadas, mensajes y cobros falsos, explicadas con ejemplos reales.</p></div>
@@ -351,6 +354,7 @@ footer a{color:#fff}
   <p style="margin:0">Revisa la fecha de cada mapa: las calles cambian.<br>Contacto: <a href="mailto:otrosojoscolaboran@gmail.com">otrosojoscolaboran@gmail.com</a></p>
 </div></footer>
 <nav class="bar" aria-label="Accesos fijos"><a class="dest" href="#mapas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapas</a><a href="mailto:otrosojoscolaboran@gmail.com?subject=Necesito%20un%20mapa&amp;body=Quiero%20llegar%20a%3A%20%0ADesde%3A%20%0A"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Pedir mapa</a><a href="#cuentanos"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Cuéntanos</a><a class="up" href="#top" aria-label="Volver arriba"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></nav>
+<script src="voz.js" defer></script>
 <script>
 (function(){var b=document.querySelector('.menubtn'),p=document.getElementById('panel');
 function set(o){b.setAttribute('aria-expanded',o?'true':'false');p.hidden=!o;if(o){var a=p.querySelector('a');if(a)a.focus();}}
