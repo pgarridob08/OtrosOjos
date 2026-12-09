@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: otrosojos
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .

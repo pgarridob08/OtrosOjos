@@ -1,0 +1,79 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recorrido al Tórax · Otros Ojos</title><link rel="icon" href="img/favicon.png">
+<style>
+body{margin:0;background:#2B2320;font-family:system-ui,-apple-system,"Segoe UI",sans-serif;color:#2B2320}
+.phone{max-width:560px;margin:0 auto;background:#F5F1EA;min-height:100vh}
+header{background:#80294E;color:#fff;padding:16px 20px;display:flex;align-items:center;gap:12px}
+header img{width:56px;height:56px;object-fit:contain}
+h1{margin:0;font-size:26px;line-height:1.15} .go{background:#D5B009;color:#2B2320;padding:0 8px;border-radius:8px}
+main{padding:18px 20px 28px} p{font-size:17px;line-height:1.45;margin:6px 0}
+.tag{font-size:12px;letter-spacing:.06em;color:#675029;font-weight:700;text-transform:uppercase;margin:0}
+h2{margin:2px 0 6px;font-size:21px}
+.btn{text-decoration:none;display:block;text-align:center;padding:14px;border-radius:12px;font-size:18px;font-weight:700;margin-top:10px;min-height:52px;box-sizing:border-box;font-family:inherit;cursor:pointer}
+.y{background:#D5B009;color:#2B2320;border:2px solid #D5B009} .o{border:2px solid #2B2320;color:#2B2320;background:#fff}
+.card{background:#fff;border-radius:14px;padding:16px;margin:12px 0}
+a:focus-visible,button:focus-visible{outline:4px solid #675029;outline-offset:3px}
+.vis{border-radius:14px;overflow:hidden;border:3px solid #2B2320;background:#EFEBE1} .vis svg{display:block;width:100%;height:auto;font-family:inherit}
+.cap{font-size:14px;color:#444;margin:6px 0 0}
+.sen{list-style:none;margin:10px 0 0;padding:0} .sen li{display:flex;gap:12px;align-items:center;background:#fff;border-radius:12px;padding:10px 12px;margin:8px 0;font-size:17px;line-height:1.35}
+.sen svg{flex:0 0 44px;width:44px;height:44px}
+.n{width:52px;height:52px;flex:0 0 52px;border-radius:50%;background:#D5B009;border:3px solid #2B2320;box-sizing:border-box;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:24px}
+.fila{display:flex;align-items:center;gap:12px;margin:14px 0 6px} .fila p{font-weight:700;margin:0}
+#t{font-size:26px;line-height:1.2;margin:0 0 6px} #d{font-size:19px}
+.prog{display:flex;gap:6px;margin:14px 0} .prog i{flex:1;height:10px;border-radius:5px;background:#D9D4C7} .prog i.on{background:#80294E}
+.nav{display:flex;gap:10px} .nav .btn{flex:1;margin-top:0} button[disabled]{opacity:.45;cursor:default}
+main{display:flex;flex-direction:column}
+main>*{order:8}
+main>.tag,main>h2{order:0} main>h2{font-size:18px} .fila{order:1;margin-top:10px} #t{order:2} #d{order:3} #e{order:3} .prog{order:4} .nav{order:5}
+#f,#v,#m{order:6;margin-top:16px} #fc,#k{order:7}
+</style></head><body><div class="phone">
+<header><img src="img/mira.svg" alt=""><h1>Paso a <span class="go">paso</span></h1></header><main>
+<p class="tag">Ejemplo · ida</p><h2>Del Terminal Los Héroes al Instituto Nacional del Tórax</h2>
+<div class="vis" id="v"></div><p class="cap" id="k"></p>
+<div class="fila"><span class="n" id="n" aria-hidden="true">1</span><p id="c" aria-live="polite"></p></div>
+<h3 id="t"></h3><p id="d"></p><ul class="sen" id="e"></ul>
+<div class="prog" id="p" aria-hidden="true"></div>
+<div class="nav"><button type="button" class="btn o" id="a">← Anterior</button><button type="button" class="btn y" id="s">Siguiente →</button></div>
+<p style="font-size:14px;color:#444;margin-top:14px">¿Te perdiste? Pide ayuda al personal del Metro o en la portería del hospital.</p>
+<a class="btn o" href="mapa-ejemplo.html">Ver la hoja para imprimir</a><a class="btn o" href="index.html#mapas">Volver a los mapas</a>
+</main></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-vereda" viewBox="0 0 24 24"><g fill="none" stroke="#2B2320" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 20h20"/><path d="M3 20v-5h7l1.5 2.5L10 20"/><path d="M21 20v-6.5h-6L13 16.5l1.5 3.5"/><path d="M12 3v5"/><path d="M12 11v.2"/></g></symbol>
+<symbol id="i-luz" viewBox="0 0 24 24"><g fill="none" stroke="#2B2320" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21V8a5 5 0 0 1 5-5h1"/><path d="M14 2h5v3.5h-5z" fill="#2B2320"/><path d="M5 21h6"/><path d="M4 4l16 16" stroke-width="2.6"/></g></symbol>
+<symbol id="i-cruce" viewBox="0 0 24 24"><g fill="none" stroke="#2B2320" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="8.5" y="2" width="7" height="13" rx="2"/><circle cx="12" cy="5.3" r=".9" fill="#2B2320"/><circle cx="12" cy="8.5" r=".9" fill="#2B2320"/><circle cx="12" cy="11.7" r=".9" fill="#2B2320"/><path d="M12 15v6"/><path d="M9 21h6"/><path d="M4 4l16 16" stroke-width="2.6"/></g></symbol>
+<symbol id="i-paradero" viewBox="0 0 24 24"><g fill="none" stroke="#2B2320" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7h9l2 3.5"/><path d="M15.5 5.5L22 7"/><path d="M4 7v14"/><path d="M20 7v14"/><path d="M7.5 16h9"/><path d="M8.5 16v5"/><path d="M15.5 16v5"/></g></symbol>
+<symbol id="i-banca" viewBox="0 0 24 24"><g fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16"/><path d="M3 14h18"/><path d="M6 8v6"/><path d="M18 8v6"/><path d="M6 14v6"/><path d="M18 14v6"/></g></symbol>
+<symbol id="s-vereda" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#D5B009" stroke="#2B2320" stroke-width="3"/><use href="#i-vereda" x="8" y="8" width="32" height="32"/></symbol>
+<symbol id="s-luz" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#D5B009" stroke="#2B2320" stroke-width="3"/><use href="#i-luz" x="8" y="8" width="32" height="32"/></symbol>
+<symbol id="s-cruce" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#D5B009" stroke="#2B2320" stroke-width="3"/><use href="#i-cruce" x="8" y="8" width="32" height="32"/></symbol>
+<symbol id="s-paradero" viewBox="0 0 48 48"><rect x="2" y="2" width="44" height="44" rx="10" fill="#D5B009" stroke="#2B2320" stroke-width="3"/><use href="#i-paradero" x="8" y="8" width="32" height="32"/></symbol>
+<symbol id="s-banca" viewBox="0 0 48 48"><circle cx="24" cy="24" r="22" fill="#675029" stroke="#fff" stroke-width="3"/><use href="#i-banca" x="9" y="9" width="30" height="30"/></symbol>
+</defs></svg>
+<script>
+var BASE="<rect width=\"460\" height=\"40\" fill=\"#BFD8B0\"/><rect y=\"40\" width=\"460\" height=\"34\" fill=\"#fff\"/><rect x=\"70\" y=\"74\" width=\"30\" height=\"526\" fill=\"#fff\"/><rect x=\"100\" y=\"250\" width=\"250\" height=\"26\" fill=\"#fff\"/><rect x=\"350\" y=\"74\" width=\"28\" height=\"526\" fill=\"#fff\"/><rect x=\"112\" y=\"86\" width=\"226\" height=\"152\" rx=\"10\" fill=\"#E3DED2\"/><rect x=\"112\" y=\"288\" width=\"226\" height=\"142\" rx=\"10\" fill=\"#D9D4C7\"/><rect x=\"134\" y=\"446\" width=\"204\" height=\"134\" rx=\"10\" fill=\"#EFD98A\" stroke=\"#2B2320\" stroke-width=\"3\"/><rect x=\"8\" y=\"86\" width=\"50\" height=\"500\" rx=\"10\" fill=\"#E3DED2\"/><rect x=\"390\" y=\"86\" width=\"62\" height=\"500\" rx=\"10\" fill=\"#E3DED2\"/><text x=\"285\" y=\"26\" text-anchor=\"middle\" font-size=\"14\" font-weight=\"700\" fill=\"#1E4D2B\">Parque Balmaceda · Av. Providencia</text><text transform=\"translate(90 572) rotate(-90)\" font-size=\"13\" font-weight=\"700\" fill=\"#2B2320\">AV. SALVADOR</text><text transform=\"translate(369 232) rotate(-90)\" font-size=\"13\" font-weight=\"700\" fill=\"#2B2320\">J. M. INFANTE</text><text x=\"122\" y=\"308\" font-size=\"13\" font-weight=\"700\" fill=\"#2B2320\">↑ GENERAL SALVO</text><rect x=\"61\" y=\"33\" width=\"48\" height=\"48\" rx=\"10\" fill=\"#C8102E\" stroke=\"#fff\" stroke-width=\"3\"/><text x=\"85\" y=\"66\" text-anchor=\"middle\" font-size=\"26\" font-weight=\"700\" fill=\"#fff\">M</text><text x=\"122\" y=\"108\" font-size=\"14\" fill=\"#2B2320\">Partes aquí:</text><text x=\"122\" y=\"129\" font-size=\"18\" font-weight=\"700\" fill=\"#2B2320\">Metro Salvador</text><text x=\"122\" y=\"342\" font-size=\"18\" font-weight=\"700\" fill=\"#2B2320\">Hospital del Salvador</text><text x=\"122\" y=\"364\" font-size=\"15\" fill=\"#2B2320\">Si lo ves, vas bien.</text><text x=\"146\" y=\"474\" font-size=\"15\" fill=\"#2B2320\">Llegas:</text><text x=\"146\" y=\"497\" font-size=\"18\" font-weight=\"700\" fill=\"#2B2320\">Instituto Nacional</text><text x=\"146\" y=\"519\" font-size=\"18\" font-weight=\"700\" fill=\"#2B2320\">del Tórax</text><text x=\"146\" y=\"542\" font-size=\"14\" fill=\"#2B2320\">J. M. Infante 717</text>",SIG={"vereda": "<use href=\"#s-vereda\" x=\"61\" y=\"150\" width=\"48\" height=\"48\"/><rect x=\"114\" y=\"159\" width=\"112\" height=\"30\" rx=\"8\" fill=\"#fff\" stroke=\"#2B2320\" stroke-width=\"2\"/><text x=\"170\" y=\"180\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2320\">Vereda rota</text>", "luz": "<use href=\"#s-luz\" x=\"150\" y=\"239\" width=\"48\" height=\"48\"/><rect x=\"202\" y=\"248\" width=\"88\" height=\"30\" rx=\"8\" fill=\"#fff\" stroke=\"#2B2320\" stroke-width=\"2\"/><text x=\"246\" y=\"269\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2320\">Poca luz</text>", "cruce": "<use href=\"#s-cruce\" x=\"340\" y=\"239\" width=\"48\" height=\"48\"/><rect x=\"160\" y=\"201\" width=\"174\" height=\"30\" rx=\"8\" fill=\"#fff\" stroke=\"#2B2320\" stroke-width=\"2\"/><text x=\"247\" y=\"222\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2320\">Cruce sin semáforo</text>", "paradero": "<use href=\"#s-paradero\" x=\"186\" y=\"33\" width=\"48\" height=\"48\"/><rect x=\"238\" y=\"42\" width=\"216\" height=\"30\" rx=\"8\" fill=\"#fff\" stroke=\"#2B2320\" stroke-width=\"2\"/><text x=\"346\" y=\"63\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2320\">Paradero en mal estado</text>", "banca": "<use href=\"#s-banca\" x=\"340\" y=\"372\" width=\"48\" height=\"48\"/><rect x=\"262\" y=\"381\" width=\"72\" height=\"30\" rx=\"8\" fill=\"#fff\" stroke=\"#675029\" stroke-width=\"2\"/><text x=\"298\" y=\"402\" text-anchor=\"middle\" font-size=\"16\" font-weight=\"700\" fill=\"#2B2320\">Banca</text>"};
+var TXT={vereda:"<b>Vereda rota.</b> Camina despacio, por el borde del parque.",luz:"<b>Poca luz de noche.</b> Mejor vuelve de día.",cruce:"<b>Cruce sin semáforo.</b> Para, mira a ambos lados y cruza.",banca:"<b>Banca.</b> Puedes sentarte a descansar aquí."};
+function mapa(vb,pts,ss,lbl){var r='<polyline points="85,84 85,263 364,263 364,512 342,512" fill="none" stroke="#E4D6A4" stroke-width="14" stroke-linejoin="round" stroke-linecap="round"/><polyline points="'+pts+'" fill="none" stroke="#D5B009" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/><polyline points="'+pts+'" fill="none" stroke="#2B2320" stroke-width="5" stroke-dasharray="12 9" stroke-linejoin="round"/>';
+ return '<svg viewBox="'+vb+'" role="img" aria-label="'+lbl+'">'+BASE+r+ss.map(function(k){return SIG[k]}).join("")+'</svg>'}
+function letrero(o){var s='<svg viewBox="0 0 460 260" role="img" aria-label="'+o.alt+'"><rect width="460" height="260" fill="'+(o.bg||"#2B2F36")+'"/><rect x="30" y="56" width="400" height="'+(o.sub?132:104)+'" rx="14" fill="'+(o.fill||"#fff")+'" stroke="#2B2320" stroke-width="4"/>';
+ var x=56;if(o.badge){s+='<'+(o.sq?'rect x="52" y="78" width="60" height="60" rx="12"':'circle cx="82" cy="108" r="30"')+' fill="#C8102E"/><text x="82" y="120" text-anchor="middle" font-size="34" font-weight="700" fill="#fff">'+o.badge+'</text>';x=126}
+ s+='<text x="'+x+'" y="'+(o.small?106:118)+'" font-size="'+(o.size||30)+'" font-weight="700" fill="#2B2320">'+o.title+'</text>';
+ if(o.small)s+='<text x="'+x+'" y="134" font-size="'+(o.size||30)+'" font-weight="700" fill="#2B2320">'+o.small+'</text>';
+ if(o.sub)s+='<text x="56" y="170" font-size="19" fill="#2B2320">'+o.sub+'</text>';
+ return s+'</svg>'}
+var D="Dibujo de referencia: aquí irá la foto real.",E="Esquema, no a escala. Las señales son de ejemplo.";
+var P=[
+[letrero({title:"Terminal Los Héroes",sub:"Buses · Tucapel Jiménez 21",alt:"Letrero del Terminal Los Héroes"}),D,"Bájate en el Terminal Los Héroes","Llegas en el bus Ahumada. Sal del terminal hacia la Alameda.",[]],
+[letrero({badge:"M",sq:1,title:"La Moneda",sub:"5 minutos a pie por la Alameda",alt:"Letrero del Metro La Moneda"}),D,"Camina hasta el Metro La Moneda","Por la Alameda, hacia la cordillera. Son 5 minutos.",[]],
+[letrero({badge:"1",title:"Los Dominicos →",sub:"Línea 1 (roja)",alt:"Letrero de andén: Línea 1, dirección Los Dominicos"}),D,"Sube al tren hacia Los Dominicos","Es la Línea 1, la roja. Pagas una sola vez.",[]],
+[letrero({badge:"1",title:"Salvador",sub:"La estación anterior es Baquedano",alt:"Letrero de la estación Salvador"}),D,"Bájate en Salvador","Son 5 estaciones desde La Moneda.",[]],
+[letrero({title:"Salida Salvador →",sub:"A mano derecha, por el pasillo",alt:"Letrero de la salida Salvador"}),D,"Toma la salida «Salvador»","Está a mano derecha. Avanza por el pasillo y sube.",[]],
+[mapa("0 0 460 300","85,84 85,263",["vereda"],"Esquema: desde el Metro Salvador se baja por Avenida Salvador hasta General Salvo. Hay una vereda rota."),E,"Camina por Av. Salvador hasta General Salvo","Sigue derecho por la misma vereda.",["vereda"]],
+[mapa("30 140 430 270","85,263 364,263",["luz","cruce"],"Esquema: se sigue por General Salvo hasta José Manuel Infante. Hay poca luz de noche y un cruce sin semáforo."),E,"Sigue por General Salvo hasta José Manuel Infante","Camina por la misma vereda.",["luz","cruce"]],
+[mapa("110 230 350 360","364,263 364,512 342,512",["banca"],"Esquema: se baja por José Manuel Infante pasando el Hospital del Salvador hasta el Instituto Nacional del Tórax. Hay una banca para descansar."),E,"Pasa el Hospital del Salvador","Si lo ves, vas bien. El edificio que sigue es el Tórax.",["banca"]],
+[letrero({fill:"#EFD98A",bg:"#675029",title:"Instituto Nacional",small:"del Tórax",size:28,sub:"José Manuel Infante 717",alt:"Letrero del Instituto Nacional del Tórax"}),"Dibujo de referencia: aquí irá la foto de la fachada.","Llegaste: Instituto Nacional del Tórax","José Manuel Infante 717, Providencia.",[]]],i=0;
+function g(x){return document.getElementById(x)}
+function r(){var s=P[i];g("v").innerHTML=s[0];g("k").textContent=s[1];g("n").textContent=i+1;g("c").textContent="Paso "+(i+1)+" de "+P.length;g("t").textContent=s[2];g("d").textContent=s[3];
+g("e").innerHTML=s[4].map(function(k){return '<li><svg aria-hidden="true"><use href="#s-'+k+'"/></svg><span>'+TXT[k]+'</span></li>'}).join("");
+g("p").innerHTML=P.map(function(_,k){return '<i class="'+(k<=i?"on":"")+'"></i>'}).join("");g("a").disabled=i===0;g("s").textContent=i===P.length-1?"Volver al inicio":"Siguiente →"}
+g("a").onclick=function(){if(i>0){i--;r()}};g("s").onclick=function(){i=i===P.length-1?0:i+1;r()};r();
+</script></body></html>

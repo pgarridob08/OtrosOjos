@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Otros Ojos · Cómo llegar</title>
+<meta name="description" content="Mapas claros y accesibles para moverse por la ciudad: hoja para imprimir y recorrido paso a paso, con fotos de lo que vas a ver.">
+<link rel="icon" href="img/favicon.png">
+<style>
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:900;font-display:swap;src:url(fonts/source-sans-3-latin-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-weight:300;font-display:swap;src:url(fonts/source-sans-3-latin-300-normal.woff2) format('woff2')}
+:root{--vino:#80294E;--vino2:#5F243E;--cafe:#675029;--mostaza:#D5B009;--beige:#D6CBBA;--lila:#BB97A7;--papel:#F5F1EA;--tinta:#2B2320;--gris:#5A4D45}
+*{box-sizing:border-box}
+body{margin:0;background:var(--papel);color:var(--tinta);font-family:'Atkinson Hyperlegible',system-ui,sans-serif;font-size:20px;line-height:1.45}
+.tit{font-family:'Source Sans 3','Atkinson Hyperlegible',sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:.01em}
+a{color:var(--vino)} a:focus-visible,button:focus-visible{outline:4px solid var(--mostaza);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+.saltar{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 16px;z-index:9}.saltar:focus{left:8px}
+nav.top{background:var(--vino);color:#fff}
+nav.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-size:28px}
+.marca img{width:44px;height:44px}
+nav.top ul{list-style:none;margin:0;padding:0;display:flex;gap:6px;flex-wrap:wrap}
+nav.top ul a{color:#fff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:999px;display:inline-block;min-height:44px}
+nav.top ul a:hover{background:var(--vino2)}
+.hero{background:var(--vino);color:#fff;padding:28px 0 56px}
+.hero .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
+.hero .txt{flex:1 1 420px}
+.hero h1{margin:0;font-size:clamp(52px,9vw,96px);line-height:.95}
+.hero h1 span{display:block;font-weight:300;font-size:.55em;margin-top:10px;letter-spacing:.03em}
+.hero p{font-size:23px;color:#F6ECF0;max-width:620px;margin:18px 0 0}
+.lente{position:relative;width:min(320px,80vw);aspect-ratio:1;flex:none;margin:0 auto}
+.lente .aro{position:absolute;inset:0;border-radius:50%;background:var(--beige);border:14px solid var(--cafe)}
+.lente .foto{position:absolute;inset:11%;border-radius:50%;overflow:hidden;border:5px solid var(--cafe);background:#E9E1D4}
+.lente .foto img{width:100%;height:100%;object-fit:cover;display:block}
+.lente i{position:absolute;top:calc(50% - 11px);width:34%;height:22px;background:var(--cafe);border-radius:11px}
+.lente i.a{left:-9%;transform:rotate(45deg)} .lente i.b{right:-9%;transform:rotate(-45deg)}
+.ruta{display:block;width:100%;height:24px}
+section{padding:48px 0}
+h2{font-size:clamp(34px,5vw,46px);color:var(--cafe);margin:0 0 8px;line-height:1.05}
+.bajada{font-size:22px;margin:0 0 28px;max-width:760px}
+.mapas{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.card{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
+.card .cab{display:flex;gap:16px;align-items:center}
+.mini{width:96px;height:96px;flex:none;border-radius:50%;border:6px solid var(--cafe);overflow:hidden;background:var(--beige)}
+.mini img{width:100%;height:100%;object-fit:cover;display:block}
+.etq{margin:0;font-size:16px;font-weight:700;color:var(--cafe);text-transform:uppercase;letter-spacing:.05em}
+.card h3{margin:2px 0 0;font-size:26px;line-height:1.15;color:var(--vino)}
+.card p{margin:0}
+.aviso{font-size:17px;color:var(--gris)}
+.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:12px 18px;border-radius:999px;font-weight:700;font-size:20px;text-decoration:none}
+.btn.p{background:var(--vino);color:#fff} .btn.p:hover{background:var(--vino2)}
+.btn.s{border:3px solid var(--cafe);color:var(--tinta);background:#fff} .btn.s:hover{background:var(--papel)}
+.acc{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:6px}
+.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;list-style:none;margin:0;padding:0}
+.pasos li{background:#fff;border-radius:20px;padding:22px;display:flex;gap:16px;align-items:flex-start}
+.pasos svg{flex:none}
+.pasos b{display:block;font-size:22px;margin-bottom:4px}
+.cuenta{background:var(--beige);border-radius:28px;padding:32px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}
+.cuenta .il{width:200px;height:200px;border-radius:50%;overflow:hidden;border:8px solid var(--cafe);flex:none;background:#E9E1D4;margin:0 auto}
+.cuenta .il img{width:100%;height:100%;object-fit:cover}
+.cuenta .txt{flex:1 1 380px}
+.cuenta h2{color:var(--vino)}
+.pronto{display:inline-block;background:#fff;border:3px dashed var(--cafe);border-radius:16px;padding:12px 18px;font-weight:700;margin-top:8px}
+.viene{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.viene div{border:3px dashed var(--lila);border-radius:20px;padding:22px;background:#fff}
+.viene h3{margin:0 0 6px;font-size:24px;color:var(--vino)}
+.viene p{margin:0}
+footer{background:var(--tinta);color:#EDE6DC;padding:32px 0;font-size:17px}
+footer .wrap{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap;align-items:center}
+footer a{color:#fff}
+@media (max-width:600px){body{font-size:19px}.marca{font-size:22px}.marca img{width:36px;height:36px}nav.top ul a{font-size:17px;padding:8px 10px}.hero{padding-bottom:40px}.cuenta{padding:24px}}
+</style>
+</head>
+<body>
+<a class="saltar" href="#mapas">Ir a los mapas</a>
+<nav class="top" aria-label="Principal"><div class="wrap">
+  <a class="marca tit" href="index.html"><img src="img/mira.svg" alt="">Otros Ojos</a>
+  <ul><li><a href="#mapas">Mapas</a></li><li><a href="#como">Cómo usarlos</a></li><li><a href="#cuentanos">Cuéntanos</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <div class="txt">
+    <h1 class="tit">Otros Ojos,<span>Cómo llegar</span></h1>
+    <p>Mapas claros para moverse por la ciudad. Con fotos de lo que vas a ver, letra grande y una hoja para imprimir.</p>
+  </div>
+  <div class="lente" aria-hidden="true">
+    <div class="aro"></div>
+    <div class="foto"><img src="img/abuela-ninos.png" alt=""></div>
+    <i class="a"></i><i class="b"></i>
+  </div>
+</div></header>
+<svg class="ruta" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12H1200" stroke="#675029" stroke-width="10" stroke-dasharray="56 30"/></svg>
+
+<main>
+<section id="mapas"><div class="wrap">
+  <h2 class="tit">¿A dónde quieres llegar?</h2>
+  <p class="bajada">Cada mapa trae un recorrido paso a paso para el celular y una hoja para imprimir por ambos lados.</p>
+  <div class="mapas">
+
+    <article class="card">
+      <div class="cab"><div class="mini"><img src="img/ruta-hospital-trabajador.jpg" alt="" style="object-position:50% 40%"></div>
+        <div><p class="etq">Providencia · Metro</p><h3>Al Hospital del Trabajador</h3></div></div>
+      <p>Desde el Terminal Los Héroes. En Baquedano eliges: caminar 12 minutos (A) o combinar a la Línea 5 (B).</p>
+      <div class="acc">
+        <a class="btn p" href="recorrido-trabajador.html">Recorrer paso a paso</a>
+        <a class="btn s" href="mapa-trabajador-a.html">Hoja A · caminando</a>
+        <a class="btn s" href="mapa-trabajador.html">Hoja B · con combinación</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cab"><div class="mini"><img src="img/ruta-hospital-trabajador.jpg" alt="" style="object-position:30% 60%"></div>
+        <div><p class="etq">Providencia · a pie y Metro</p><h3>Al Hospital del Trabajador, desde la Municipalidad</h3></div></div>
+      <p>Desde Pedro de Valdivia 963: unos 15 minutos a pie, 3 estaciones por la Línea 1 y 12 minutos por Ramón Carnicer.</p>
+      <div class="acc">
+        <a class="btn p" href="recorrido-trabajador-c.html">Recorrer paso a paso</a>
+        <a class="btn s" href="mapa-trabajador-c.html">Hoja para imprimir</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cab"><div class="mini"><img src="img/pareja-mayores.png" alt=""></div>
+        <div><p class="etq">Providencia · ejemplo</p><h3>Al Instituto Nacional del Tórax</h3></div></div>
+      <p>Desde el Terminal Los Héroes. En el tramo a pie el mapa avisa dónde hay vereda rota, poca luz o una banca para descansar.</p>
+      <p class="aviso">Ejemplo: las señales son simuladas y faltan fotos.</p>
+      <div class="acc">
+        <a class="btn p" href="recorrido-torax.html">Recorrer paso a paso</a>
+        <a class="btn s" href="mapa-ejemplo.html">Hoja para imprimir</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cab"><div class="mini"><img src="img/sm-fachada.jpg" alt=""></div>
+        <div><p class="etq">San Miguel · ejemplo</p><h3>A la Casa de la Cultura de San Miguel</h3></div></div>
+      <p>El primer mapa que probamos, ahora con letra grande y una foto por cada paso.</p>
+      <p class="aviso">Ejemplo: fotos ilustrativas.</p>
+      <div class="acc">
+        <a class="btn p" href="recorrido.html">Recorrer paso a paso</a>
+        <a class="btn s" href="mapa-san-miguel.html">Hoja para imprimir</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cab"><div class="mini"><img src="img/etm-llegada.jpg" alt=""></div>
+        <div><p class="etq">Vitacura · evento pasado</p><h3>Al EtMday, Parque Bicentenario</h3></div></div>
+      <p>Dos rutas desde el Metro Tobalaba para el evento del 19 al 21 de noviembre: una con menos caminata y otra con menos espera.</p>
+      <p class="aviso">Hecho para esas fechas: recorridos y paraderos pueden haber cambiado.</p>
+      <div class="acc">
+        <a class="btn p" href="etmday.html">Ver las dos rutas</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="cab"><div class="mini"><img src="img/olg-llegada.jpg" alt=""></div>
+        <div><p class="etq">San Felipe · en auto</p><h3>A Olguín Gourmet, La Troya</h3></div></div>
+      <p>Desde el Liceo Mixto San Felipe, unos 2,8 km en auto, con fotos de cada hito del camino.</p>
+      <div class="acc">
+        <a class="btn p" href="recorrido-olguin.html">Recorrer paso a paso</a>
+        <a class="btn s" href="mapa-olguin.html">Hoja para imprimir</a>
+        <a class="btn s" href="olguin.html">Página del lugar</a>
+      </div>
+    </article>
+
+  </div>
+</div></section>
+
+<section id="como" style="padding-top:8px"><div class="wrap">
+  <h2 class="tit">Cómo usar un mapa</h2>
+  <ol class="pasos">
+    <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="#D6CBBA" stroke="#675029" stroke-width="4"/><rect x="22" y="12" width="20" height="38" rx="4" fill="none" stroke="#675029" stroke-width="4"/><path d="M29 44h6" stroke="#675029" stroke-width="4" stroke-linecap="round"/></svg>
+      <div><b>En el celular</b>Abre «Recorrer paso a paso». Ves un paso por pantalla, con la foto de lo que vas a encontrar.</div></li>
+    <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="#D6CBBA" stroke="#675029" stroke-width="4"/><path d="M22 26V14h20v12M20 26h24a4 4 0 0 1 4 4v10h-6M22 40h-6V30a4 4 0 0 1 4-4M22 34h20v16H22z" fill="none" stroke="#675029" stroke-width="4" stroke-linejoin="round"/></svg>
+      <div><b>En papel</b>Abre la hoja e imprímela en tamaño carta, por ambos lados. Al frente va la ida; atrás, el mapa y la vuelta.</div></li>
+    <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="#D5B009" stroke="#675029" stroke-width="6"/><path d="M32 2v14M32 48v14M2 32h14M48 32h14" stroke="#675029" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="32" r="9" fill="#80294E"/></svg>
+      <div><b>Con alguien de confianza</b>Escribe en la hoja el teléfono de alguien a quien llamar si te pierdes.</div></li>
+  </ol>
+</div></section>
+
+<section id="cuentanos" style="padding-top:8px"><div class="wrap">
+  <div class="cuenta">
+    <div class="il"><img src="img/pareja-mayores.png" alt="Ilustración: una pareja de personas mayores, él con bastón"></div>
+    <div class="txt">
+      <h2 class="tit">¿Conoces este camino? Cuéntanos.</h2>
+      <p>Una vereda rota, un atajo, qué había antes en esa esquina o un lugar al que necesitas llegar. Mándanos un mensaje o un audio, sin crear cuenta.</p>
+      <!-- OCULTO hasta tener el número de Otros Ojos: reemplazar 56900000000
+      <p><a class="btn p" style="display:inline-flex;gap:12px" href="https://wa.me/56900000000?text=Hola%20Otros%20Ojos%2C%20quiero%20contarles%20algo%20de%20un%20camino">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.3A9 9 0 1 1 21 12z"/></svg>
+        Cuéntanos por WhatsApp</a></p>
+      <p><a class="btn s" style="display:inline-flex" href="https://wa.me/56900000000?text=Hola%20Otros%20Ojos%2C%20necesito%20un%20mapa%20para%20llegar%20a%3A%20">Pedir un mapa nuevo</a></p>
+      -->
+      <p class="pronto">Muy pronto: WhatsApp de Otros Ojos para mensajes y audios.</p>
+    </div>
+  </div>
+</div></section>
+
+<section style="padding-top:8px"><div class="wrap">
+  <h2 class="tit">Lo que viene</h2>
+  <div class="viene">
+    <div><h3>Que no te engañen</h3><p>Alertas sobre llamadas, mensajes y cobros falsos, explicadas con ejemplos reales.</p></div>
+    <div><h3>Si te duele algo</h3><p>Un atlas del cuerpo para saber a qué especialista ir.</p></div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p style="margin:0"><b class="tit" style="font-size:22px;color:#fff">Otros Ojos</b><br>Mapas abiertos, sin cuentas ni contraseñas. Cada mapa indica de dónde vienen sus fotos.</p>
+  <p style="margin:0">Revisa la fecha de cada mapa: las calles cambian.</p>
+</div></footer>
+</body>
+</html>
