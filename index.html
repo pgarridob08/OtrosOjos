@@ -3,14 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Otros Ojos · Cómo llegar</title>
-<meta name="description" content="Mapas claros y accesibles para moverse por la ciudad: hoja para imprimir y recorrido paso a paso, con fotos de lo que vas a ver.">
+<title>Otros Ojos · Un mapa de experiencias entre generaciones</title>
+<meta name="description" content="Un mapa de experiencias entre generaciones: las personas mayores cuentan lo vivido y los niños lo preguntan, lo escriben y lo guardan.">
+<meta property="og:title" content="Otros Ojos · Pregúntale hoy">
+<meta property="og:description" content="Un mapa de experiencias entre generaciones: las personas mayores cuentan lo vivido y los niños lo preguntan, lo escriben y lo guardan.">
+<meta property="og:image" content="https://otrosojos.onrender.com/img/compartir.png">
+<meta property="og:url" content="https://otrosojos.onrender.com/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/favicon.png">
 <style>
 @font-face{font-family:'Atkinson Hyperlegible';font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Atkinson Hyperlegible';font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-latin-700-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:900;font-display:swap;src:url(fonts/source-sans-3-latin-900-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:300;font-display:swap;src:url(fonts/source-sans-3-latin-300-normal.woff2) format('woff2')}
+@font-face{font-family:'Patrick Hand';font-weight:400;font-display:swap;src:url(fonts/patrick-hand-latin-400-normal.woff2) format('woff2')}
 :root{--vino:#80294E;--vino2:#5F243E;--cafe:#675029;--mostaza:#D5B009;--beige:#D6CBBA;--lila:#BB97A7;--papel:#F5F1EA;--tinta:#2B2320;--gris:#5A4D45}
 *{box-sizing:border-box}
 body{overflow-wrap:break-word;margin:0;background:var(--papel);color:var(--tinta);font-family:'Atkinson Hyperlegible',system-ui,sans-serif;font-size:20px;line-height:1.45}
@@ -44,316 +52,188 @@ nav.top .panel .wrap{display:grid;flex-wrap:initial;justify-content:initial;alig
 .panel a.p{background:var(--vino);color:#fff}
 .navder{display:flex;align-items:center;gap:10px;flex-wrap:wrap;justify-content:flex-end}
 
-.hero{background:var(--vino);color:#fff;padding:28px 0 56px}
-.hero .wrap{display:flex;align-items:center;gap:40px;flex-wrap:wrap}
-.hero .txt{flex:1 1 420px}
-.hero h1{margin:0;font-size:clamp(52px,9vw,96px);line-height:.95}
-.hero h1 span{display:block;font-weight:300;font-size:.55em;margin-top:10px;letter-spacing:.03em}
-.hero p{font-size:23px;color:#F6ECF0;max-width:620px;margin:18px 0 0}
-.lente{position:relative;width:min(320px,80vw);aspect-ratio:1;flex:none;margin:0 auto}
-.lente .aro{position:absolute;inset:0;border-radius:50%;background:var(--beige);border:14px solid var(--cafe)}
-.lente .foto{position:absolute;inset:11%;border-radius:50%;overflow:hidden;border:5px solid var(--cafe);background:#E9E1D4}
-.lente .foto img{width:100%;height:100%;object-fit:cover;display:block}
-.lente i{position:absolute;top:calc(50% - 11px);width:34%;height:22px;background:var(--cafe);border-radius:11px}
-.lente i.a{left:-9%;transform:rotate(45deg)} .lente i.b{right:-9%;transform:rotate(-45deg)}
-.ruta{display:block;width:100%;height:24px}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:26px;max-width:760px}
-.tile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:104px;padding:14px 8px;border-radius:18px;border:3px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;text-align:center;font-weight:700;font-size:19px;line-height:1.15}
-.tile:hover{background:var(--vino2);border-color:#fff}
-.tile.y{background:var(--mostaza);border-color:var(--mostaza);color:var(--tinta)}
-.bar{display:none}
-.hero .vozfila{grid-column:1/-1;margin:12px 0 0}
-.por>.vozfila{margin:-12px 0 0}
-section{padding:48px 0}
-h2{font-size:clamp(34px,5vw,46px);color:var(--cafe);margin:0 0 8px;line-height:1.05}
-.bajada{font-size:22px;margin:0 0 28px;max-width:760px}
-.mapas{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(320px,100%),1fr));gap:24px}
-.card{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.card .cab{display:flex;gap:16px;align-items:center}
-.mini{width:96px;height:96px;flex:none;border-radius:50%;border:6px solid var(--cafe);overflow:hidden;background:var(--beige)}
-.mini img{width:100%;height:100%;object-fit:cover;display:block}
-.etq{margin:0;font-size:16px;font-weight:700;color:var(--cafe);text-transform:uppercase;letter-spacing:.05em}
-.card h3{margin:2px 0 0;font-size:26px;line-height:1.15;color:var(--vino)}
-.card p{margin:0}
-.aviso{font-size:17px;color:var(--gris)}
-.btn{display:flex;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:12px 18px;border-radius:999px;font-weight:700;font-size:20px;text-decoration:none}
-.btn.p{background:var(--vino);color:#fff} .btn.p:hover{background:var(--vino2)}
-.btn.s{border:3px solid var(--cafe);color:var(--tinta);background:#fff} .btn.s:hover{background:var(--papel)}
-.acc{display:flex;flex-direction:column;gap:8px;margin-top:auto;padding-top:6px}
-.por{display:flex;flex-direction:column;gap:28px}
-.quien{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px}
-.quien div{background:#fff;border-radius:20px;padding:22px;display:flex;flex-direction:column;gap:10px}
-.quien img{width:96px;height:96px;border-radius:50%;border:5px solid var(--cafe);background:#E9E1D4;object-fit:cover}
-.quien h3{margin:0;font-size:24px;color:var(--vino)} .quien p{margin:0}
-.juntos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:14px;counter-reset:j}
-.juntos li{background:#fff;border-radius:18px;padding:18px;border-top:8px solid var(--cafe);counter-increment:j}
-.juntos li::before{content:counter(j);display:flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:50%;background:var(--mostaza);font-weight:700;font-size:22px;margin-bottom:8px}
-.juntos b{display:block;font-size:21px}
-.datos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:16px}
-.datos div{background:var(--vino);color:#fff;border-radius:20px;padding:22px}
-.datos strong{display:block;font-family:'Source Sans 3',sans-serif;font-weight:900;font-size:52px;line-height:1}
-.datos p{margin:6px 0 8px} .datos small{font-size:15px;color:#F3E3EA;display:block;line-height:1.35}
-.datos a{color:#fff}
-.volunt{background:#fff;border:4px dashed var(--cafe);border-radius:24px;padding:26px;display:flex;gap:24px;align-items:center;flex-wrap:wrap}
-.volunt img{width:140px;height:140px;border-radius:50%;border:6px solid var(--cafe);background:#E9E1D4;flex:none}
-.volunt .t{flex:1 1 260px;min-width:0} .volunt h3{margin:0 0 6px;font-size:28px;color:var(--vino)} .volunt p{margin:0 0 10px}
-.volunt .acc{flex-direction:row;flex-wrap:wrap}
-.pasos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:20px;list-style:none;margin:0;padding:0}
-.pasos li{background:#fff;border-radius:20px;padding:22px;display:flex;gap:16px;align-items:flex-start}
-.pasos svg{flex:none}
-.pasos b{display:block;font-size:22px;margin-bottom:4px}
-.cuenta{background:var(--beige);border-radius:28px;padding:32px;display:flex;gap:32px;align-items:center;flex-wrap:wrap}
-.cuenta .il{width:200px;height:200px;border-radius:50%;overflow:hidden;border:8px solid var(--cafe);flex:none;background:#E9E1D4;margin:0 auto}
-.cuenta .il img{width:100%;height:100%;object-fit:cover}
-.cuenta .txt{flex:1 1 260px;min-width:0}
-.cuenta h2{color:var(--vino)}
-.pronto{display:inline-block;background:#fff;border:3px dashed var(--cafe);border-radius:16px;padding:12px 18px;font-weight:700;margin-top:8px}
-.viene{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:20px}
-.viene div{border:3px dashed var(--lila);border-radius:20px;padding:22px;background:#fff}
-.viene h3{margin:0 0 6px;font-size:24px;color:var(--vino)}
-.viene p{margin:0}
-footer{background:var(--tinta);color:#EDE6DC;padding:32px 0;font-size:17px}
-footer .wrap{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap;align-items:center}
-footer a{color:#fff}
-@media (max-width:760px){
- body{font-size:19px;padding-bottom:100px}
- html{scroll-padding-top:80px;scroll-padding-bottom:120px}
- nav.top .navder ul{display:none} .menubtn{min-height:48px;padding:6px 14px;font-size:18px} nav.top .wrap{flex-wrap:nowrap} .marca{font-size:24px}.marca img{width:38px;height:38px}
- section{scroll-margin-top:72px}
- .hero{padding:14px 0 20px}
- .hero .wrap{display:grid;grid-template-columns:84px minmax(0,1fr);column-gap:14px;row-gap:0;align-items:center}
- .hero .txt{display:contents}
- .lente{grid-column:1;grid-row:1;width:84px;margin:0}.lente .aro{border-width:6px}.lente .foto{border-width:2px}.lente i{height:8px;top:calc(50% - 4px)}
- .hero h1{grid-column:2;grid-row:1;font-size:40px}.hero h1 span{margin-top:4px}
- .hero p{grid-column:1/-1;font-size:18px;line-height:1.4;margin-top:12px}
- .tiles{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
- .tile{min-height:60px;flex-direction:row;justify-content:flex-start;gap:10px;padding:8px 12px;font-size:17px;text-align:left;border-radius:14px}.tile svg{width:24px;height:24px}
- .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--papel);padding:12px 10px calc(10px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -6px 16px rgba(43,35,32,.12)}
- .bar::before{content:"";position:absolute;left:0;right:0;top:0;height:6px;background:repeating-linear-gradient(90deg,var(--cafe) 0 28px,transparent 28px 44px)}
- .bar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:62px;border-radius:16px;background:#fff;color:var(--tinta);text-decoration:none;font-weight:700;font-size:15px;border:2px solid var(--beige)}
- .bar a svg{color:var(--vino)}
- .bar a.dest{background:var(--vino);color:#fff;border-color:var(--vino)} .bar a.dest svg{color:#fff}
- .bar a.up{flex:0 0 58px;border-radius:50%;min-height:58px;height:58px;align-self:center;background:var(--cafe);border-color:var(--cafe);color:#fff} .bar a.up svg{color:#fff}
- .cuenta{padding:24px}
- .mini{width:72px;height:72px;border-width:5px}.card{padding:18px}.card h3{font-size:23px}.mapas{gap:16px}
-}
 
-@media (max-width:370px){
- .marca{font-size:20px;gap:8px}.marca img{width:32px;height:32px}
- .menubtn{padding:6px 10px;font-size:17px;gap:6px}
- .hero .wrap{grid-template-columns:68px minmax(0,1fr)}.lente{width:68px}.hero h1{font-size:34px}
- .hero p{font-size:17px}
- .tile{font-size:15px;padding:8px;gap:6px}.tile svg{width:20px;height:20px}
- .hero .vozfila{margin-top:8px} .hero .voz{min-height:44px;padding:4px 14px;font-size:16px}
- .bar{gap:5px;padding-left:6px;padding-right:6px}.bar a{font-size:13px}.bar a.up{flex-basis:50px;height:50px;min-height:50px}
+nav.top .navder{flex-wrap:nowrap}nav.top .navder ul{flex-wrap:nowrap}nav.top .navder ul a{padding:8px 10px;font-size:18px;gap:6px;white-space:nowrap}
+@media (min-width:761px) and (max-width:1130px){nav.top .navder ul{display:none}}
+.marca img{width:auto;height:46px;display:block}
+h1,h2,h3{font-family:'Source Sans 3','Atkinson Hyperlegible',sans-serif;font-weight:900;letter-spacing:-.015em;text-wrap:balance}
+h2{font-size:clamp(36px,5.4vw,56px);line-height:1;color:var(--vino);margin:0 0 14px}
+.mano{font-family:'Patrick Hand','Atkinson Hyperlegible',cursive;font-weight:400;letter-spacing:0}
+section{padding:64px 0}
+.bajada{font-size:22px;margin:0 0 30px;max-width:680px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;text-align:center;min-height:56px;padding:12px 26px;border-radius:999px;font:inherit;font-weight:700;font-size:20px;text-decoration:none;border:3px solid transparent;cursor:pointer}
+.btn.p{background:var(--vino);color:#fff}.btn.p:hover{background:var(--vino2)}
+.btn.s{border-color:var(--vino);color:var(--vino);background:transparent}.btn.s:hover{background:#fff}
+.btn.y{background:var(--mostaza);color:var(--tinta)}.btn.y:hover{background:#E6C32A}
+.btn.c{border-color:rgba(255,255,255,.7);color:#fff}.btn.c:hover{background:var(--vino2)}
+.fila{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.hero{background:var(--vino);color:#fff;position:relative;overflow:hidden;padding:56px 0 84px}
+.hero h1{margin:0;font-size:clamp(46px,8.4vw,104px);line-height:.95;letter-spacing:-.03em;max-width:11ch}
+.hero .lead{font-size:23px;max-width:560px;margin:22px 0 28px;color:#F6ECF0}
+.hero .hilo{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;pointer-events:none}
+.hero .wrap{position:relative;z-index:1}
+.hero .ov{position:absolute;right:-22px;top:64px;width:min(560px,42vw);z-index:0}
+.rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr));gap:22px}
+.rel article{border-radius:24px;overflow:hidden;display:flex;flex-direction:column;background:#fff}
+.rel article.v{background:var(--vino);color:#fff}.rel article.b{background:var(--beige)}
+.rel .t{padding:26px 26px 12px;display:flex;flex-direction:column;gap:12px;flex:1}
+.rel h3{margin:0;font-size:32px;line-height:1.02;color:var(--vino)}.rel .v h3{color:var(--mostaza)}
+.rel blockquote{margin:0;font-weight:700;font-size:21px;line-height:1.36}
+.rel .f{margin:0;font-size:16px}
+.rel svg.d,.rel .dib svg{display:block;width:100%;height:auto;aspect-ratio:1080/410}
+.nota{margin:24px 0 0;max-width:720px}
+.preg{background:var(--mostaza);position:relative;overflow:hidden}.preg .sig{position:absolute;right:max(20px,calc(50% - 540px));top:50%;height:78%;transform:translateY(-50%)}
+.preg h2{color:var(--tinta)}
+.preg .una{font-size:clamp(42px,7.4vw,88px);line-height:1;color:var(--vino);margin:0;min-height:3.05em;max-width:15ch;text-wrap:balance}
+.preg .tip{font-size:21px;max-width:560px;margin:14px 0 26px;min-height:2.9em}
+.preg .btn.s{border-color:var(--tinta);color:var(--tinta)}.preg .btn.s:hover{background:#E6C32A}
+.juego .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:36px 48px;align-items:center}
+.juego .hoja{display:block;border:3px solid var(--vino);border-radius:16px;overflow:hidden;background:#fff}
+.juego .hoja img{display:block;width:100%;height:auto}
+.juego ol{margin:0 0 24px;padding-left:26px}.juego li{margin:0 0 10px;padding-left:4px}
+.idv{background:var(--vino);color:#fff}
+.idv .par{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(340px,100%),1fr));gap:36px 56px}
+.idv h2{color:#fff}.idv h3{margin:0 0 10px;font-size:clamp(32px,4.4vw,46px);line-height:1.02}.idv .vuelta h3{color:var(--mostaza);font-size:clamp(36px,5vw,54px)}
+.idv p{margin:0 0 18px;max-width:480px}.idv svg.via{display:block;width:100%;height:92px;margin:0 0 18px}
+.cif{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:28px 48px}
+.cif strong{display:block;font-family:'Source Sans 3',sans-serif;font-weight:900;font-size:clamp(72px,10vw,120px);line-height:.9;color:var(--vino);letter-spacing:-.04em}
+.cif p{margin:10px 0 0;max-width:380px}.fuente{font-size:16px;color:var(--gris);margin:26px 0 0;max-width:760px}
+.origen{background:var(--beige)}
+.origen .dos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:24px 56px}
+.origen p{margin:0 0 14px;max-width:560px}
+.fases{list-style:none;margin:0;padding:0}.fases li{padding:12px 0;border-bottom:2px solid rgba(43,35,32,.25)}.fases li:last-child{border:0}.fases b{color:var(--vino)}
+.manda .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:32px 56px;align-items:center}
+.manda ul{margin:0 0 24px;padding-left:22px;max-width:620px}.manda li{margin:0 0 8px}
+.manda img{width:100%;height:auto;display:block}
+footer{background:var(--tinta);color:#EDE6DC;padding:36px 0;font-size:17px}
+footer .wrap{display:flex;gap:24px 48px;justify-content:space-between;flex-wrap:wrap;align-items:center}footer a{color:#fff}footer img{height:60px;width:auto;display:block;margin-bottom:10px}
+.bar{display:none}
+@media (max-width:1000px){.preg .sig{display:none}}
+@media (max-width:900px){.hero .ov{width:210px;top:auto;bottom:20px;right:-22px;width:240px}.hero{padding-bottom:230px}}
+@media (max-width:760px){
+ body{font-size:19px;padding-bottom:96px}
+ nav.top .navder ul{display:none}nav.top .wrap{flex-wrap:nowrap}.marca img{height:42px}.menubtn{min-height:48px;padding:6px 14px;font-size:18px}
+ section{padding:48px 0;scroll-margin-top:72px}.hero{padding-top:34px}.hero .lead{font-size:20px}.bajada{font-size:20px}
+ .preg .una{min-height:4.05em}.fila .btn{width:100%}
+ .manda .wrap{grid-template-columns:minmax(0,1fr)}.manda img{max-width:240px}
+ .bar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;background:var(--papel);padding:10px 10px calc(10px + env(safe-area-inset-bottom));gap:8px;box-shadow:0 -4px 14px rgba(43,35,32,.14)}
+ .bar a{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:60px;border-radius:14px;background:#fff;color:var(--tinta);text-decoration:none;font-weight:700;font-size:15px}
+ .bar a svg{color:var(--vino)}.bar a.dest{background:var(--vino);color:#fff}.bar a.dest svg{color:#fff}
 }
 </style>
 </head>
 <body id="top">
-<a class="saltar" href="#mapas">Ir a los mapas</a>
+<a class="saltar" href="#historias">Ir a las historias</a>
 <nav class="top" aria-label="Principal"><div class="wrap">
-  <a class="marca tit" href="#top"><img src="img/mira.svg" alt="">Otros Ojos</a>
-  <div class="navder"><ul><li><a class="dest" href="#mapas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapas</a></li><li><a href="mailto:otrosojoscolaboran@gmail.com?subject=Necesito%20un%20mapa&amp;body=Quiero%20llegar%20a%3A%20%0ADesde%3A%20%0A"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Pedir un mapa</a></li><li><a href="#como"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg>Cómo usarlos</a></li><li><a href="#colabora"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6 1.6 0 3 .6 4 1.6 1-1 2.4-1.6 4-1.6 3.3 0 6 2.7 6 6"/></svg>Colabora</a></li><li><a href="#cuentanos"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Cuéntanos</a></li></ul><button class="menubtn" type="button" aria-expanded="false" aria-controls="panel"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" class="h"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" class="x"><path d="M6 6l12 12M18 6L6 18"/></svg>Menú</button></div>
+  <a class="marca" href="#top"><img src="img/logo-horizontal-vino.svg" alt="Otros Ojos, inicio"></a>
+  <div class="navder"><ul><li><a href="#historias"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2z"/><path d="M12 6v14"/></svg>Historias</a></li><li><a href="#preguntas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg>Preguntas</a></li><li><a href="#juego"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1-4L16 5l3 3L8 19z"/><path d="M14 7l3 3"/></svg>El juego</a></li><li><a href="mapas.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapas</a></li><li><a class="dest" href="#cuentanos"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Cuéntanos</a></li></ul><button class="menubtn" type="button" aria-expanded="false" aria-controls="panel"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" class="h"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true" class="x"><path d="M6 6l12 12M18 6L6 18"/></svg>Menú</button></div>
 </div><div class="panel" id="panel" hidden><div class="wrap">
-  <div><h2 class="tit">Mapas · ¿A dónde vas?</h2><ul>
-    <li><a href="#m-trabajador">Hospital del Trabajador<small>Desde el Terminal Los Héroes</small></a></li>
-    <li><a href="#m-trabajador-c">Hospital del Trabajador<small>Desde la Municipalidad de Providencia</small></a></li>
-    <li><a href="#m-torax">Instituto Nacional del Tórax<small>Ejemplo</small></a></li>
-    <li><a href="#m-sanmiguel">Casa de la Cultura de San Miguel<small>Ejemplo</small></a></li>
-    <li><a href="#m-etmday">EtMday, Parque Bicentenario<small>Evento pasado</small></a></li>
-    <li><a href="#m-olguin">Olguín Gourmet, San Felipe<small>En auto</small></a></li>
+  <div><h2 class="tit">Historias</h2><ul>
+    <li><a class="p" href="#cuentanos">Cuéntanos una historia</a></li>
+    <li><a href="#historias">Leer y escuchar historias</a></li>
+    <li><a href="#preguntas">Preguntas para hacer hoy</a></li>
+    <li><a href="#juego">Sigue el hilo<small>El juego para imprimir</small></a></li>
   </ul></div>
-  <div><h2 class="tit">Participa</h2><ul>
-    <li><a class="p" href="mailto:otrosojoscolaboran@gmail.com?subject=Necesito%20un%20mapa&amp;body=Quiero%20llegar%20a%3A%20%0ADesde%3A%20%0A">Pedir un mapa nuevo</a></li>
-    <li><a href="#colabora">Por qué hacer mapas juntos</a></li>
-    <li><a href="mailto:otrosojoscolaboran@gmail.com?subject=Quiero%20ser%20voluntario%2Fa&amp;body=Nombre%3A%20%0AComuna%3A%20%0AC%C3%B3mo%20me%20gustar%C3%ADa%20ayudar%3A%20%0A">Quiero ser voluntario/a</a></li>
-    <li><a href="#cuentanos">Cuéntanos de un camino</a></li>
-  </ul>
-  <h2 class="tit" style="margin-top:16px">Ayuda</h2><ul>
-    <li><a href="#como">Cómo usar un mapa</a></li>
-    <li><a href="#viene">Lo que viene</a></li>
+  <div><h2 class="tit">Mapas y proyecto</h2><ul>
+    <li><a href="mapas.html">Mapas para acompañar<small>Rutas paso a paso y para imprimir</small></a></li>
+    <li><a href="#origen">De dónde viene Otros Ojos</a></li>
+    <li><a href="https://www.instagram.com/otrosojos.educan">Instagram<small>@otrosojos.educan</small></a></li>
     <li><a href="mailto:otrosojoscolaboran@gmail.com">Escríbenos<small>otrosojoscolaboran@gmail.com</small></a></li>
   </ul></div>
 </div></div></nav>
 
-<header class="hero"><div class="wrap">
-  <div class="txt" data-voz="Escuchar la portada">
-    <h1 class="tit">Otros Ojos,<span>Cómo llegar</span></h1>
-    <p>Mapas claros para moverse por la ciudad. Con fotos de lo que vas a ver, letra grande y una hoja para imprimir.</p>
-    <nav class="tiles" aria-label="Accesos rápidos">
-      <a class="tile y" href="#mapas"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Ver mapas</a>
-      <a class="tile" href="mailto:otrosojoscolaboran@gmail.com?subject=Necesito%20un%20mapa&amp;body=Quiero%20llegar%20a%3A%20%0ADesde%3A%20%0A"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Pedir un mapa</a>
-      <a class="tile" href="#como"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg>Cómo usarlos</a>
-      <a class="tile" href="#colabora"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6 1.6 0 3 .6 4 1.6 1-1 2.4-1.6 4-1.6 3.3 0 6 2.7 6 6"/></svg>Colabora</a>
-    </nav>
+<header class="hero">
+  <img class="ov" src="img/ovillo-vino.svg" alt="">
+  <div class="wrap" data-voz="Escuchar la portada">
+    <h1>La historia que nadie pregunta se pierde.</h1>
+    <p class="lead">Las personas mayores cuentan lo que vivieron. Los niños preguntan, escuchan y lo escriben. Así se arma Otros Ojos: un mapa de experiencias.</p>
+    <div class="fila" data-voz-aqui><a class="btn y" href="#preguntas">Haz una pregunta hoy</a><a class="btn c" href="#historias">Lee las historias</a></div>
   </div>
-  <div class="lente" aria-hidden="true">
-    <div class="aro"></div>
-    <div class="foto"><img src="img/abuela-ninos.webp" alt=""></div>
-    <i class="a"></i><i class="b"></i>
-  </div>
-</div></header>
-<svg class="ruta" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true"><path d="M0 12H1200" stroke="#675029" stroke-width="10" stroke-dasharray="56 30"/></svg>
+</header>
 
 <main>
-<section id="mapas"><div class="wrap" data-voz="Escuchar los mapas">
-  <h2 class="tit">¿A dónde quieres llegar?</h2>
-  <p class="bajada">Cada mapa trae un recorrido paso a paso para el celular y una hoja para imprimir por ambos lados.</p>
-  <div class="mapas">
-
-    <article class="card" id="m-trabajador">
-      <div class="cab"><div class="mini"><img loading="lazy" decoding="async" src="img/ruta-hospital-trabajador.jpg" alt="" style="object-position:50% 40%"></div>
-        <div><p class="etq">Providencia · Metro</p><h3>Al Hospital del Trabajador</h3></div></div>
-      <p>Desde el Terminal Los Héroes. En Baquedano eliges: caminar 12 minutos (A) o combinar a la Línea 5 (B).</p>
-      <div class="acc">
-        <a class="btn p" href="recorrido-trabajador.html">Recorrer paso a paso</a>
-        <a class="btn s" href="mapa-trabajador-a.html">Hoja A · caminando</a>
-        <a class="btn s" href="mapa-trabajador.html">Hoja B · con combinación</a>
-      </div>
-    </article>
-
-    <article class="card" id="m-trabajador-c">
-      <div class="cab"><div class="mini"><img loading="lazy" decoding="async" src="img/ruta-hospital-trabajador.jpg" alt="" style="object-position:30% 60%"></div>
-        <div><p class="etq">Providencia · a pie y Metro</p><h3>Al Hospital del Trabajador, desde la Municipalidad</h3></div></div>
-      <p>Desde Pedro de Valdivia 963: unos 15 minutos a pie, 3 estaciones por la Línea 1 y 12 minutos por Ramón Carnicer.</p>
-      <div class="acc">
-        <a class="btn p" href="recorrido-trabajador-c.html">Recorrer paso a paso</a>
-        <a class="btn s" href="mapa-trabajador-c.html">Hoja para imprimir</a>
-      </div>
-    </article>
-
-    <article class="card" id="m-torax">
-      <div class="cab"><div class="mini"><img loading="lazy" decoding="async" src="img/pareja-mayores.webp" alt=""></div>
-        <div><p class="etq">Providencia · ejemplo</p><h3>Al Instituto Nacional del Tórax</h3></div></div>
-      <p>Desde el Terminal Los Héroes. En el tramo a pie el mapa avisa dónde hay vereda rota, poca luz o una banca para descansar.</p>
-      <p class="aviso">Ejemplo: las señales son simuladas y faltan fotos.</p>
-      <div class="acc">
-        <a class="btn p" href="recorrido-torax.html">Recorrer paso a paso</a>
-        <a class="btn s" href="mapa-ejemplo.html">Hoja para imprimir</a>
-      </div>
-    </article>
-
-    <article class="card" id="m-sanmiguel">
-      <div class="cab"><div class="mini"><img loading="lazy" decoding="async" src="img/sm-fachada.jpg" alt=""></div>
-        <div><p class="etq">San Miguel · ejemplo</p><h3>A la Casa de la Cultura de San Miguel</h3></div></div>
-      <p>El primer mapa que probamos, ahora con letra grande y una foto por cada paso.</p>
-      <p class="aviso">Ejemplo: fotos ilustrativas.</p>
-      <div class="acc">
-        <a class="btn p" href="recorrido.html">Recorrer paso a paso</a>
-        <a class="btn s" href="mapa-san-miguel.html">Hoja para imprimir</a>
-      </div>
-    </article>
-
-    <article class="card" id="m-etmday">
-      <div class="cab"><div class="mini"><img loading="lazy" decoding="async" src="img/etm-llegada.jpg" alt=""></div>
-        <div><p class="etq">Vitacura · evento pasado</p><h3>Al EtMday, Parque Bicentenario</h3></div></div>
-      <p>Dos rutas desde el Metro Tobalaba para el evento del 19 al 21 de noviembre: una con menos caminata y otra con menos espera.</p>
-      <p class="aviso">Hecho para esas fechas: recorridos y paraderos pueden haber cambiado.</p>
-      <div class="acc">
-        <a class="btn p" href="etmday.html">Ver las dos rutas</a>
-      </div>
-    </article>
-
-    <article class="card" id="m-olguin">
-      <div class="cab"><div class="mini"><img loading="lazy" decoding="async" src="img/olg-llegada.jpg" alt=""></div>
-        <div><p class="etq">San Felipe · en auto</p><h3>A Olguín Gourmet, La Troya</h3></div></div>
-      <p>Desde el Liceo Mixto San Felipe, unos 2,8 km en auto, con fotos de cada hito del camino.</p>
-      <div class="acc">
-        <a class="btn p" href="recorrido-olguin.html">Recorrer paso a paso</a>
-        <a class="btn s" href="mapa-olguin.html">Hoja para imprimir</a>
-        <a class="btn s" href="olguin.html">Página del lugar</a>
-      </div>
-    </article>
-
+<section id="historias"><div class="wrap">
+  <h2>Historias que nos contaron</h2>
+  <p class="bajada">Una pregunta y alguien que se acuerda. Puedes leerlas o escucharlas.</p>
+  <div class="rel">
+<article class=""><div class="t" data-voz="Escuchar la historia"><h3 class="mano">¿Cómo se conocieron tus papás?</h3><blockquote>“Mi mami me contó que, cuando paseaba por la plaza, divisó a un hermoso joven. Tanto se entusiasmó que chocó con un árbol. Ese joven era mi papi.”</blockquote><div data-voz-aqui></div></div><div class="dib"><svg viewBox="0 730 1080 410" aria-hidden="true" preserveAspectRatio="xMidYMax slice"><path d="M-10 1110C200 1110 420 1118 640 1108S900 1112 1090 1110" fill="none" stroke="#80294E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><path d="M700 1110V960" stroke="#80294E" stroke-width="40"/><circle cx="700" cy="890" r="125" fill="#80294E"/><path d="M610 850C660 790 760 800 790 860M625 930C690 860 770 890 800 935M690 1000C700 940 760 930 795 965" fill="none" stroke="#F5F1EA" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M400 1010C330 960 300 915 330 880C355 852 390 868 400 895C410 868 445 852 470 880C500 915 470 960 400 1010Z" fill="#D5B009"/><path d="M500 960H545M505 920L540 905M505 1000L540 1015" fill="none" stroke="#80294E" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/></svg></div></article>
+<article class="v"><div class="t" data-voz="Escuchar la historia"><h3 class="mano">¿Cómo pasabas el frío?</h3><blockquote>“Mi abuela nos calentaba ladrillos en la fogata. Cuando nos íbamos a acostar, nos los pasaba para calentar nuestras camas y ropas.”</blockquote><div data-voz-aqui></div></div><div class="dib"><svg viewBox="0 730 1080 410" aria-hidden="true" preserveAspectRatio="xMidYMax slice"><path d="M-10 1122H1090" fill="none" stroke="#F5F1EA" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/><rect x="285" y="1026" width="170" height="78" rx="12" fill="#F5F1EA"/><rect x="467" y="1026" width="170" height="78" rx="12" fill="#F5F1EA"/><rect x="649" y="1026" width="170" height="78" rx="12" fill="#F5F1EA"/><rect x="376" y="938" width="170" height="78" rx="12" fill="#F5F1EA"/><rect x="558" y="938" width="170" height="78" rx="12" fill="#F5F1EA"/><path d="M565 925C470 925 455 850 510 800C520 835 540 838 548 822C560 790 545 765 575 730C580 775 670 800 665 865C662 912 620 928 565 925Z" fill="#D5B009"/><circle cx="566" cy="880" r="34" fill="#D5B009"/><circle cx="566" cy="880" r="21.08" fill="#F5F1EA"/><circle cx="571" cy="880" r="11.22" fill="#2B2320"/></svg></div></article>
+<article class="b"><div class="t" data-voz="Escuchar la historia"><h3 class="mano">¿Qué cuentos te contaban?</h3><blockquote>“Recuerdo con mucha emoción los cuentos que mi abuela me relataba. Eran inventados por ella. Era la vida de una mariposa que usaba bototos.”</blockquote><div data-voz-aqui></div></div><div class="dib"><svg viewBox="0 730 1080 410" aria-hidden="true" preserveAspectRatio="xMidYMax slice"><g transform="translate(540 930) scale(1 1)"><path d="M12 -10C60 -150 220 -170 235 -80C245 -10 130 20 12 10Z" fill="#D5B009"/><path d="M12 10C110 20 190 60 165 120C140 170 40 110 12 40Z" fill="#D5B009"/></g><g transform="translate(540 930) scale(-1 1)"><path d="M12 -10C60 -150 220 -170 235 -80C245 -10 130 20 12 10Z" fill="#D5B009"/><path d="M12 10C110 20 190 60 165 120C140 170 40 110 12 40Z" fill="#D5B009"/></g><circle cx="680" cy="870" r="38" fill="#F5F1EA"/><circle cx="680" cy="870" r="23.56" fill="#F5F1EA"/><circle cx="670" cy="870" r="12.540000000000001" fill="#2B2320"/><circle cx="400" cy="870" r="38" fill="#F5F1EA"/><circle cx="400" cy="870" r="23.56" fill="#F5F1EA"/><circle cx="410" cy="870" r="12.540000000000001" fill="#2B2320"/><path d="M540 850V990" fill="none" stroke="#80294E" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/><path d="M532 835C520 800 490 790 475 800M548 835C560 800 590 790 605 800" fill="none" stroke="#80294E" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M535 985L505 1040M545 985L575 1040" fill="none" stroke="#80294E" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(505 1040) scale(-1 1)"><path d="M-20 0H20V38C52 42 66 52 66 78H-20Z" fill="#80294E" stroke="#80294E" stroke-width="6" stroke-linejoin="round"/><path d="M-6 14H20M-6 30H20" stroke="#F5F1EA" stroke-width="6"/></g><g transform="translate(575 1040) scale(1 1)"><path d="M-20 0H20V38C52 42 66 52 66 78H-20Z" fill="#80294E" stroke="#80294E" stroke-width="6" stroke-linejoin="round"/><path d="M-6 14H20M-6 30H20" stroke="#F5F1EA" stroke-width="6"/></g><path d="M-10 1128C200 1128 300 1124 430 1124M650 1124C800 1124 900 1130 1090 1128" fill="none" stroke="#80294E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/></svg></div></article>
   </div>
+  <p class="nota">Nos las contaron personas mayores en la encuesta Otros Ojos de 2021. Van sin nombre y con el texto abreviado. <a href="mailto:otrosojoscolaboran@gmail.com?subject=Quiero%20saber%20m%C3%A1s%20de%20una%20historia&amp;body=La%20historia%20es%3A%20%0A%0AMe%20interesa%20porque%3A%20%0A">¿Quieres saber más de una?</a> Le preguntamos a quien la contó si quiere darse a conocer.</p>
 </div></section>
 
-<section id="colabora" style="padding-top:8px"><div class="wrap por" data-voz="Escuchar esta parte">
-  <div>
-    <h2 class="tit">¿Por qué hacer mapas juntos?</h2>
-    <p class="bajada" style="margin-bottom:0">Lo que sabe quien camina el barrio no sale en Google: dónde la vereda está rota, en qué esquina hay una banca, qué letrero mirar para no perderse. Un mapa hecho con esas personas sirve más que uno hecho desde un computador. Y al hacerlo, todos aprenden algo.</p>
-  </div>
-  <div class="quien">
-    <div><img loading="lazy" decoding="async" src="img/pareja-mayores.webp" alt=""><h3>La persona mayor enseña</h3><p>Muestra el camino, los atajos y qué había antes en esa esquina. Pasa de recibir ayuda a guiar.</p></div>
-    <div><img loading="lazy" decoding="async" src="img/nino.webp" alt=""><h3>Quien acompaña aprende</h3><p>Un nieto, una vecina o un voluntario aprende a mirar la ciudad con otros ojos: a leerla, describirla y escuchar sus historias.</p></div>
-    <div><img loading="lazy" decoding="async" src="img/abuela-ninos.webp" alt=""><h3>Quien usa el mapa llega tranquilo</h3><p>Alguien que conoce el camino lo recorrió antes. Y si algo cambió, puede avisarnos para mejorarlo.</p></div>
-  </div>
-  <div>
-    <h3 class="tit" style="font-size:30px;color:var(--cafe);margin:0 0 14px">Cómo se hace un mapa juntos</h3>
-    <ol class="juntos">
-      <li><b>Eligen un destino</b>Un consultorio, la municipalidad, la casa de una amiga.</li>
-      <li><b>Lo recorren juntos</b>Y sacan fotos de lo que sirve para orientarse.</li>
-      <li><b>Nos lo cuentan</b>Con fotos, un audio o un mensaje.</li>
-      <li><b>Lo armamos</b>Hoja para imprimir y recorrido paso a paso.</li>
-      <li><b>Lo mejoramos</b>Quien lo usa nos avisa qué cambió.</li>
+<section id="preguntas" class="preg"><svg class="sig" viewBox="330 480 440 680" aria-hidden="true"><path d="M385 690C400 560 500 500 590 520C720 548 750 690 660 780C600 840 555 860 555 960" fill="none" stroke="#80294E" stroke-width="54" stroke-linecap="round"/><circle cx="552" cy="1088" r="52" fill="#80294E"/><circle cx="552" cy="1088" r="32" fill="#F5F1EA"/><circle cx="562" cy="1088" r="17" fill="#2B2320"/></svg><div class="wrap">
+  <h2>Pregúntale hoy</h2>
+  <p class="una mano" id="una" aria-live="polite">¿A qué jugabas cuando tenías mi edad?</p>
+  <p class="tip" id="tip">Pídele que te enseñe las reglas. Y jueguen.</p>
+  <div class="fila"><button class="btn p" id="otra" type="button" hidden>Otra pregunta</button><button class="btn s" id="compartir" type="button" hidden>Enviársela a alguien</button></div>
+  <noscript><ul><li>¿Cómo era el camino a tu escuela? Pregunta con quién iba y cuánto se demoraba.</li><li>¿Qué se comía en tu casa los domingos? Pide la receta y anótala con sus palabras.</li><li>¿Quién te enseñó algo que todavía haces? Ojalá te lo muestre mientras te cuenta.</li><li>¿Qué había antes en esta esquina? Esta se hace mejor caminando.</li><li>¿Cómo se conocieron tus papás? Pregunta también qué pensó cada uno del otro.</li><li>¿Qué cuentos te contaban? Pídele que te cuente uno tal como lo recuerda.</li><li>¿Cómo pasabas el frío? Las respuestas te van a sorprender.</li></ul></noscript>
+</div></section>
+
+<section id="juego" class="juego"><div class="wrap">
+  <a class="hoja" href="pdf/juego-sigue-el-hilo.pdf"><img loading="lazy" decoding="async" src="img/juego-sigue-el-hilo.webp" width="1100" height="850" alt="Hoja del juego Sigue el hilo: cinco paradas con preguntas unidas por el hilo de un ovillo y un espacio para dibujar una ruta"></a>
+  <div data-voz="Escuchar cómo se juega">
+    <h2>Sigue el hilo, el juego</h2>
+    <p class="bajada" style="margin-bottom:18px">Una hoja, lápices de colores y una persona mayor con ganas de contar.</p>
+    <ol>
+      <li>El niño sigue el hilo y pregunta en cada parada.</li>
+      <li>Dibuja o escribe algo que no quiera olvidar.</li>
+      <li>Al final se dan vuelta los papeles: le dibuja a la persona mayor cómo llegar a un lugar que hoy le cuesta.</li>
     </ol>
-  </div>
-  <div class="datos">
-    <div><strong>19,8 %</strong><p>de las personas en Chile tiene 60 años o más.</p><small>Censo 2024, <a href="https://www.ine.gob.cl/sala-de-prensa/prensa/general/noticia/2026/09/29/en-el-pa%C3%ADs-residen-3.665.028-personas-de-60-a%C3%B1os-o-m%C3%A1s-equivalentes-al-19-8-de-la-poblaci%C3%B3n-residente">INE</a>.</small></div>
-    <div><strong>49 %</strong><p>de las personas mayores se siente sola. En 2016 era el 40 %.</p><small>VI Encuesta Calidad de Vida en la Vejez 2022, <a href="https://www.uc.cl/noticias/personas-mayores-recuperan-satisfaccion-con-la-vida-a-niveles-pre-pandemia-pero-aumenta-la-soledad/">UC y Caja Los Andes</a>.</small></div>
-    <div><strong>96 %</strong><p>de las personas mayores encuestadas cree importante transmitir sus vivencias a los niños.</p><small>Encuesta Otros Ojos a 48 personas mayores, Magíster en Diseño e Innovación Sostenible UDD, 2021.</small></div>
-  </div>
-  <div class="volunt">
-    <img loading="lazy" decoding="async" src="img/abuela-ninos.webp" alt="">
-    <div class="t">
-      <h3>Súmate como voluntario o voluntaria</h3>
-      <p>Acompaña a una persona mayor a recorrer un camino, saca las fotos o revisa que un mapa siga al día. Escríbenos y coordinamos.</p>
-      <div class="acc">
-        <a class="btn p" style="gap:10px" href="mailto:otrosojoscolaboran@gmail.com?subject=Quiero%20ser%20voluntario%2Fa&amp;body=Nombre%3A%20%0AComuna%3A%20%0AC%C3%B3mo%20me%20gustar%C3%ADa%20ayudar%3A%20%0A"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="7" r="3"/><circle cx="16" cy="7" r="3"/><path d="M2 20c0-3.3 2.7-6 6-6 1.6 0 3 .6 4 1.6 1-1 2.4-1.6 4-1.6 3.3 0 6 2.7 6 6"/></svg>Quiero ser voluntario/a</a>
-        <a class="btn s" href="mailto:otrosojoscolaboran@gmail.com?subject=Quiero%20hacer%20un%20mapa%20con%20alguien&amp;body=Destino%3A%20%0ADesde%3A%20%0AQui%C3%A9n%20me%20acompa%C3%B1a%3A%20%0A">Quiero hacer un mapa con alguien</a>
-      </div>
-    </div>
+    <div class="fila" data-voz-aqui><a class="btn p" href="pdf/juego-sigue-el-hilo.pdf">Descargar e imprimir</a></div>
+    <p style="margin:18px 0 0">Es una versión de prueba, para niños de 8 a 11 años. <a href="mailto:otrosojoscolaboran@gmail.com?subject=Jugamos%20Sigue%20el%20hilo&amp;body=Lo%20que%20m%C3%A1s%20nos%20gust%C3%B3%3A%20%0A%0ALo%20que%20no%20se%20entendi%C3%B3%3A%20%0A">Cuéntanos cómo les fue</a>.</p>
   </div>
 </div></section>
 
-<section id="como" style="padding-top:8px"><div class="wrap" data-voz="Escuchar">
-  <h2 class="tit">Cómo usar un mapa</h2>
-  <ol class="pasos">
-    <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="#D6CBBA" stroke="#675029" stroke-width="4"/><rect x="22" y="12" width="20" height="38" rx="4" fill="none" stroke="#675029" stroke-width="4"/><path d="M29 44h6" stroke="#675029" stroke-width="4" stroke-linecap="round"/></svg>
-      <div><b>En el celular</b>Abre «Recorrer paso a paso». Ves un paso por pantalla, con la foto de lo que vas a encontrar.</div></li>
-    <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="27" fill="#D6CBBA" stroke="#675029" stroke-width="4"/><path d="M22 26V14h20v12M20 26h24a4 4 0 0 1 4 4v10h-6M22 40h-6V30a4 4 0 0 1 4-4M22 34h20v16H22z" fill="none" stroke="#675029" stroke-width="4" stroke-linejoin="round"/></svg>
-      <div><b>En papel</b>Abre la hoja e imprímela en tamaño carta, por ambos lados. Al frente va la ida; atrás, el mapa y la vuelta.</div></li>
-    <li><svg width="56" height="56" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22" fill="#D5B009" stroke="#675029" stroke-width="6"/><path d="M32 2v14M32 48v14M2 32h14M48 32h14" stroke="#675029" stroke-width="5" stroke-linecap="round"/><circle cx="32" cy="32" r="9" fill="#80294E"/></svg>
-      <div><b>Con alguien de confianza</b>Escribe en la hoja el teléfono de alguien a quien llamar si te pierdes.</div></li>
-  </ol>
-</div></section>
-
-<section id="cuentanos" style="padding-top:8px"><div class="wrap">
-  <div class="cuenta">
-    <div class="il"><img loading="lazy" decoding="async" src="img/pareja-mayores.webp" alt="Ilustración: una pareja de personas mayores, él con bastón"></div>
-    <div class="txt" data-voz="Escuchar">
-      <h2 class="tit">¿Conoces este camino? Cuéntanos.</h2>
-      <p>Una vereda rota, un atajo, qué había antes en esa esquina o un lugar al que necesitas llegar. Mándanos un mensaje o un audio, sin crear cuenta.</p>
-      <!-- OCULTO hasta tener el número de Otros Ojos: reemplazar 56900000000
-      <p><a class="btn p" style="display:inline-flex;gap:12px" href="https://wa.me/56900000000?text=Hola%20Otros%20Ojos%2C%20quiero%20contarles%20algo%20de%20un%20camino">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 0 1-13.5 7.8L3 21l1.3-4.3A9 9 0 1 1 21 12z"/></svg>
-        Cuéntanos por WhatsApp</a></p>
-      <p><a class="btn s" style="display:inline-flex" href="https://wa.me/56900000000?text=Hola%20Otros%20Ojos%2C%20necesito%20un%20mapa%20para%20llegar%20a%3A%20">Pedir un mapa nuevo</a></p>
-      -->
-      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:8px">
-        <a class="btn p" style="gap:12px" href="mailto:otrosojoscolaboran@gmail.com?subject=Les%20cuento%20de%20un%20camino"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Escríbenos por correo</a>
-        <a class="btn s" href="mailto:otrosojoscolaboran@gmail.com?subject=Necesito%20un%20mapa&amp;body=Quiero%20llegar%20a%3A%20%0ADesde%3A%20%0A">Pedir un mapa nuevo</a>
-      </div>
-      <p style="margin-top:10px">Escribe a <b>otrosojoscolaboran@gmail.com</b>. Puedes adjuntar fotos o un audio.</p>
-      <p class="pronto">Muy pronto también por WhatsApp.</p>
-    </div>
+<section id="ida-y-vuelta" class="idv"><div class="wrap">
+  <div class="par">
+    <div class="ida"><svg class="via" viewBox="0 0 520 92" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M8 60C70 60 90 16 160 20S250 82 320 70S430 20 512 34" fill="none" stroke="#F5F1EA" stroke-width="9" stroke-linecap="round"/></svg>
+      <h3>Yo te cuento el camino que hice.</h3><p>Las personas mayores saben de juegos, oficios, comidas y barrios que ya cambiaron. Cuando alguien les pregunta, eso queda para los que vienen.</p><a class="btn c" href="#cuentanos">Cuéntanos una historia</a></div>
+    <div class="vuelta"><svg class="via" viewBox="0 0 520 92" preserveAspectRatio="xMinYMid meet" aria-hidden="true"><path d="M8 34C90 20 120 84 200 74S330 20 440 60" fill="none" stroke="#D5B009" stroke-width="9" stroke-linecap="round" stroke-dasharray="22 17"/><path d="M462 78C444 54 436 46 436 34A26 26 0 0 1 488 34C488 46 480 54 462 78Z" fill="#D5B009"/><circle cx="462" cy="34" r="13" fill="#F5F1EA"/><circle cx="465" cy="34" r="6.500" fill="#2B2320"/></svg>
+      <h3 class="mano">Yo te acompaño en el que viene.</h3><p>Hoy les toca aprender rutas nuevas: otro hospital, otra micro. Alguien más joven puede dibujarles el camino, paso a paso y con letra grande.</p><a class="btn y" href="mapas.html">Ver los mapas</a></div>
   </div>
 </div></section>
 
-<section id="viene" style="padding-top:8px"><div class="wrap" data-voz="Escuchar">
-  <h2 class="tit">Lo que viene</h2>
-  <div class="viene">
-    <div><h3>Que no te engañen</h3><p>Alertas sobre llamadas, mensajes y cobros falsos, explicadas con ejemplos reales.</p></div>
-    <div><h3>Si te duele algo</h3><p>Un atlas del cuerpo para saber a qué especialista ir.</p></div>
+<section id="por-que"><div class="wrap">
+  <h2>Unos quieren contar y los otros, estar ahí</h2>
+  <div class="cif">
+    <div><strong>96%</strong><p>de las personas mayores cree importante transmitir sus vivencias.</p></div>
+    <div><strong>100%</strong><p>de los niños dice que le gusta pasar tiempo con personas mayores.</p></div>
   </div>
+  <p class="fuente">Encuesta Otros Ojos, 2021: 48 personas mayores y 44 niños de 8 a 11 años. Es una muestra pequeña y no representa a todo el país.</p>
+</div></section>
+
+<section id="origen" class="origen"><div class="wrap">
+  <h2>De la vivencia al relato</h2>
+  <div class="dos">
+    <div><p>Otros Ojos nació en 2021 como tesis del Magíster en Diseño e Innovación Sostenible de la Universidad del Desarrollo. La pregunta era cómo lograr que los niños rescataran y escribieran las historias de sus mayores.</p>
+    <p>Para responderla escuchamos a docentes, niños y personas mayores, y usamos la Brújula de Diseño para Mejorar la Vida, de <a href="https://theindexproject.org/">The Index Project</a>, en Dinamarca. Trabajamos con su Guía del Profesor, traducida por la Facultad de Diseño de la misma universidad.</p></div>
+    <ul class="fases"><li><b>Preparar.</b> Elegimos el desafío: que no se pierda lo que vivieron las personas mayores.</li><li><b>Percibir.</b> Preguntamos y escuchamos.</li><li><b>Prototipar.</b> Dibujamos la idea, armamos una maqueta y la revisamos con docentes.</li><li><b>Producir.</b> En eso estamos: esta página, el juego y las historias que lleguen.</li></ul>
+  </div>
+</div></section>
+
+<section id="cuentanos" class="manda"><div class="wrap">
+  <div data-voz="Escuchar">
+    <h2>Aquí va la historia de tu familia</h2>
+    <p class="bajada" style="margin-bottom:18px">Pregúntale a una persona mayor por algo que vivió y mándanos lo que te contó, escrito o en audio.</p>
+    <ul>
+      <li>Antes, pídele permiso. Puede ir con su nombre, con sus iniciales o sin nombre.</li>
+      <li>No publicamos nada sin confirmarlo contigo. Si cambian de idea, la sacamos.</li>
+      <li>Si tienes menos de 18 años, pídele a una persona adulta de tu familia que nos escriba.</li>
+    </ul>
+    <div class="fila" data-voz-aqui><a class="btn p" href="mailto:otrosojoscolaboran@gmail.com?subject=Una%20historia%20para%20Otros%20Ojos&amp;body=La%20historia%3A%20%0A%0AQui%C3%A9n%20la%20vivi%C3%B3%3A%20%0A%0A%C2%BFEsa%20persona%20sabe%20que%20la%20env%C3%ADo%20y%20est%C3%A1%20de%20acuerdo%3F%20%0A%0A%C2%BFSe%20puede%20publicar%20en%20la%20p%C3%A1gina%20y%20en%20Instagram%3F%20%0A%0ALa%20firmamos%20con%20nombre%2C%20iniciales%20o%20sin%20nombre%3A%20%0A%0ATengo%2018%20a%C3%B1os%20o%20m%C3%A1s%3A%20">Enviar por correo</a><a class="btn s" href="https://www.instagram.com/otrosojos.educan">Escribir por Instagram</a></div>
+    <p style="margin:18px 0 0">También puedes escribir a <b>otrosojoscolaboran@gmail.com</b>.</p>
+  </div>
+  <img loading="lazy" decoding="async" src="img/diente-de-leon.svg" alt="">
 </div></section>
 </main>
 
 <footer><div class="wrap">
-  <p style="margin:0"><b class="tit" style="font-size:22px;color:#fff">Otros Ojos</b><br>Mapas abiertos, sin cuentas ni contraseñas. Cada mapa indica de dónde vienen sus fotos.</p>
-  <p style="margin:0">Revisa la fecha de cada mapa: las calles cambian.<br>Contacto: <a href="mailto:otrosojoscolaboran@gmail.com">otrosojoscolaboran@gmail.com</a></p>
+  <div><img src="img/logo-horizontal-vino.svg" alt="Otros Ojos">Un mapa de experiencias entre generaciones.</div>
+  <p style="margin:0"><a href="https://www.instagram.com/otrosojos.educan">@otrosojos.educan</a><br><a href="mailto:otrosojoscolaboran@gmail.com">otrosojoscolaboran@gmail.com</a><br><a href="mapas.html">Mapas para acompañar</a></p>
 </div></footer>
-<nav class="bar" aria-label="Accesos fijos"><a class="dest" href="#mapas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapas</a><a href="mailto:otrosojoscolaboran@gmail.com?subject=Necesito%20un%20mapa&amp;body=Quiero%20llegar%20a%3A%20%0ADesde%3A%20%0A"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Pedir mapa</a><a href="#cuentanos"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Cuéntanos</a><a class="up" href="#top" aria-label="Volver arriba"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></a></nav>
+<nav class="bar" aria-label="Accesos fijos"><a href="#historias"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2z"/><path d="M12 6v14"/></svg>Historias</a><a href="#preguntas"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .8-1 1.5V14"/><circle cx="12" cy="17.2" r=".6" fill="currentColor"/></svg>Preguntar</a><a href="mapas.html"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2z"/><path d="M9 4v14M15 6v14"/></svg>Mapas</a><a class="dest" href="#cuentanos"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Cuéntanos</a></nav>
 <script src="voz.js" defer></script>
 <script>
 (function(){var b=document.querySelector('.menubtn'),p=document.getElementById('panel');
@@ -362,6 +242,13 @@ b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='tru
 p.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){set(false);b.focus();}});
 document.addEventListener('click',function(e){if(!p.hidden&&!e.target.closest('nav.top'))set(false);});})();
+
+(function(){var viejas=/^#(m-[a-z]+(-c)?|mapas|como|colabora|viene)$/;if(viejas.test(location.hash))location.replace('mapas.html'+location.hash);})();
+(function(){var Q=[["¿A qué jugabas cuando tenías mi edad?", "Pídele que te enseñe las reglas. Y jueguen."], ["¿Cómo era el camino a tu escuela?", "Pregunta con quién iba y cuánto se demoraba."], ["¿Qué se comía en tu casa los domingos?", "Pide la receta y anótala con sus palabras."], ["¿Quién te enseñó algo que todavía haces?", "Ojalá te lo muestre mientras te cuenta."], ["¿Qué había antes en esta esquina?", "Esta se hace mejor caminando."], ["¿Cómo se conocieron tus papás?", "Pregunta también qué pensó cada uno del otro."], ["¿Qué cuentos te contaban?", "Pídele que te cuente uno tal como lo recuerda."], ["¿Cómo pasabas el frío?", "Las respuestas te van a sorprender."]],i=0,u=document.getElementById('una'),t=document.getElementById('tip'),o=document.getElementById('otra'),c=document.getElementById('compartir');
+o.hidden=false;
+o.addEventListener('click',function(){i=(i+1)%Q.length;u.textContent=Q[i][0];t.textContent=Q[i][1];});
+if(navigator.share){c.hidden=false;c.addEventListener('click',function(){navigator.share({title:'Otros Ojos',text:'Pregúntale hoy: '+Q[i][0],url:location.origin+location.pathname+'#preguntas'}).catch(function(){});});}
+})();
 </script>
 </body>
 </html>
